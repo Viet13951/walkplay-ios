@@ -66,6 +66,8 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>WalkPlay connects to a local hidws WebSocket server to control your audio DAC.</string>
 	<key>NSAppTransportSecurity</key>

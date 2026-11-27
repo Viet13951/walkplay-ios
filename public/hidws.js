@@ -394,7 +394,7 @@
    * State + navigator.hid proxy
    * ------------------------------------------------------------------ */
   var state = {
-    mode: (function () { try { return localStorage.getItem(CONN_MODE_KEY) === 'remote' ? 'remote' : 'local'; } catch (e) { return 'local'; } })(),
+    mode: (function () { try { var m = localStorage.getItem(CONN_MODE_KEY); if (m === 'remote' || m === 'local') return m; return REAL_HID ? 'local' : 'remote'; } catch (e) { return REAL_HID ? 'local' : 'remote'; } })(),
     url: (function () { try { return localStorage.getItem(REMOTE_URL_KEY) || DEFAULT_REMOTE_URL; } catch (e) { return DEFAULT_REMOTE_URL; } })(),
     /* Optional access control (hidws >= 1.3.0): empty = open server. */
     authToken: (function () { try { return localStorage.getItem(REMOTE_TOKEN_KEY) || ''; } catch (e) { return ''; } })(),
