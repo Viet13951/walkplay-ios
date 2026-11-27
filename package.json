@@ -7,9 +7,13 @@
 	"scripts": {
 		"dev": "vite",
 		"build": "vite build",
-		"preview": "vite preview"
+		"preview": "vite preview",
+		"build:ios": "node scripts/prepare-ios-web.mjs && npx cap sync ios"
 	},
 	"dependencies": {
+		"@capacitor/cli": "^8.6.3",
+		"@capacitor/core": "^8.6.3",
+		"@capacitor/ios": "^8.6.3",
 		"vue": "^3.4.31"
 	},
 	"devDependencies": {

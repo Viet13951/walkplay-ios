@@ -1,0 +1,12 @@
+{
+  "appId": "com.walkplay.peq",
+  "appName": "WalkPlay",
+  "webDir": "ios-web",
+  "server": {
+    "iosScheme": "capacitor",
+    "allowNavigation": ["*"]
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

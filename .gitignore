@@ -1,4 +1,6 @@
 node_modules/
 dist/
+ios-web/
+ios/App/App/public/
 *.local
 .DS_Store
